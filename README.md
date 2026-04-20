@@ -36,7 +36,7 @@ sudo apt install mininet -y
 sudo apt install python3-pip -y
 
 # Install Ryu SDN controller
-pip3 install ryu eventlet==0.30.2
+pip install ryu
 
 # Install iperf for throughput testing
 sudo apt install iperf -y
